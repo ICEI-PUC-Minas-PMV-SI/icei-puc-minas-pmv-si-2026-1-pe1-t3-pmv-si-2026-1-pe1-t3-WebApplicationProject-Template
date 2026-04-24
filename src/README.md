@@ -1,11 +1,43 @@
-# Instruções de utilização
+# Código Fonte
 
-## Instalação do Site
+## Estrutura
 
-O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores...
+```text
+src/
+|-- assets/
+|   |-- fonts/
+|   |-- icons/
+|   `-- images/
+|-- components/
+|-- data/
+|-- js/
+|   `-- modules/
+|-- pages/
+|-- styles/
+|-- tests/
+`-- index.html
+```
+
+## Como executar
+
+1. Instale as dependências com `npm install`.
+2. Rode o ambiente local com `npm run dev`.
+3. Abra o endereço informado pelo Vite no navegador.
+
+## Convenções
+
+- `components/`: blocos reutilizáveis da interface.
+- `pages/`: telas completas do sistema.
+- `js/modules/`: módulos JavaScript compartilhados.
+- `styles/`: estilos globais e futuros arquivos segmentados por tela/componente.
+- `data/`: mocks e estruturas auxiliares em JSON.
 
 ## Histórico de versões
 
-### [0.1.0] - DD/MM/AAAA
+### [0.1.0] - 24/04/2026
+
 #### Adicionado
-- Adicionado ...
+
+- Estrutura inicial do front-end.
+- Configurações base de lint e formatação.
+- Página inicial de placeholder para evolução do projeto.
